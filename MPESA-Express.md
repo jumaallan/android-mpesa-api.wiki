@@ -1,4 +1,3 @@
-## MPESA Express (STKPush)
 Simple use cases with Daraja will look something like this:
 
 ```java
