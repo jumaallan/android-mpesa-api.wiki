@@ -1,4 +1,4 @@
-Simple use cases with Daraja will look something like this:
+Simple use cases with MPESA Express (STKPush) will look something like this:
 
 ```java
 //For Sandbox Mode
