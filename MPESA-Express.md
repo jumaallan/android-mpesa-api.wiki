@@ -184,5 +184,5 @@ Make the `Daraja STKPush` request with ease now:
 
 The whole process looks similar to these screenshots:
 
-<img src="https://github.com/twigaeng/android-daraja-sdk/blob/master/screenshots/daraja-start-page.png" width="280"/>  <img src="https://github.com/twigaeng/android-daraja-sdk/blob/master/screenshots/daraja-error-page.png" width="280"/> <img src="https://github.com/twigaeng/android-daraja-sdk/blob/master/screenshots/daraja-mpesa-working.png" width="280"/>    
+<img src="https://github.com/twigaeng/android-daraja-sdk/blob/master/screenshots/daraja-error-page.png" width="300"/> <img src="https://github.com/twigaeng/android-daraja-sdk/blob/master/screenshots/daraja-mpesa-working.png" width="300"/>    
 
